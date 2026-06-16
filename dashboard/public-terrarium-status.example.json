@@ -1,0 +1,62 @@
+{
+  "updated_at": "2026-06-16T06:00:00Z",
+  "overall_status": "working",
+  "vitality": 74,
+  "formula_version": "v0.2-rtk",
+  "note": "Public sanitized Terrarium view. Private control room stays local.",
+  "cells": [
+    {
+      "name": "Fable",
+      "role": "system architect / reasoning + code",
+      "status": "working",
+      "current_task": "harness + Badass Fable wiring",
+      "risk": ""
+    },
+    {
+      "name": "Keystone / Codex",
+      "role": "build / execution",
+      "status": "working",
+      "current_task": "creator engine + task board + dashboard docs",
+      "risk": ""
+    },
+    {
+      "name": "Badass Fable",
+      "role": "local cheap lane",
+      "status": "healthy",
+      "current_task": "drafts / triage / summaries",
+      "risk": "draft-only until promoted"
+    },
+    {
+      "name": "Watcher",
+      "role": "immune system",
+      "status": "healthy",
+      "current_task": "approval gates + loop health",
+      "risk": ""
+    },
+    {
+      "name": "Mining Engine",
+      "role": "knowledge mining + filtering",
+      "status": "working",
+      "current_task": "condense raw sources into public artifacts",
+      "risk": "manual until durable local loop"
+    }
+  ],
+  "watcher": {
+    "status": "healthy",
+    "last_marker_seen": "2026-06-16",
+    "approval_gates_triggered": 0
+  },
+  "memory": {
+    "structured_pages": 12,
+    "raw_sources_waiting": 8,
+    "coverage_gaps": [
+      "trading-design",
+      "x-archive-parse"
+    ]
+  },
+  "energy": {
+    "local_offload": "MLX Qwen local lane live",
+    "funding": "public-safe funding packet in progress",
+    "revenue_experiments": "pre-launch experiments only"
+  }
+}

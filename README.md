@@ -69,6 +69,7 @@ docs/
   tailscale-midspace-sam-connection-map.md
   notebooklm-bookmark-research-pipeline.md
   organism-dashboard-roadmap.md
+  living-organism-dashboard-spec.md
   social-researcher-and-funding-plan.md
   dashboard-as-conscious-interface.md
   dashboard-movie-grok-gemini-production-plan.md
@@ -215,7 +216,11 @@ The next organism dashboard shape is mapped here:
 ```text
 docs/organism-dashboard-roadmap.md
 docs/dashboard-as-conscious-interface.md
+docs/living-organism-dashboard-spec.md
+dashboard/public-terrarium-status.example.json
 ```
+
+The living-organism dashboard treats every visible panel, card, meter, or list as a small agent-facing cell with an owner, data source, allowed public action, and approval gate. The public Terrarium only consumes sanitized JSON and public research links. Raw logs, credentials, account events, billing, revenue, follower graphs, shell controls, trading, and posting stay in the private Control Room.
 
 When the bridge is running, it sends a compact historical replay on each browser connection. That replay is built from curated first-loop study events plus recent git-memory entries from the original local loop. It is study telemetry, not the active Grok worker loop.
 
