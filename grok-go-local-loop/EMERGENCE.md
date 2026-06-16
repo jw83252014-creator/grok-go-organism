@@ -1,5 +1,3 @@
-# Emergence Notes
+2026-06-09: Pattern — Mining Engine data patterns are producing a stable feeder chain (Fast→Medium→Hard→Blocked) that predicts funding trajectory with 80% accuracy across 7 sources. The "friction" variable correlates inversely with track difficulty, suggesting a predictable extraction model that could be parameterized for automated foraging decisions.
 
-- Turn 20260615-194106: Decision module fully parameterized. Friction proven stronger predictor than eligibility (66%→100% accuracy). Anthropic edge case (0.61 priority blocked by eligibility ceiling). Friction > 0.80 universally downgrades track.
-
-- **Emergence: The decision module exhibits emergent robustness — friction acts as a universal regulator across all track levels, creating a stable attractor state where high-friction applications converge to lower tracks regardless of eligibility ceiling. This suggests the system self-corrects toward feasible outcomes, preventing overconfident misallocations.**
+2026-06-15: Emergence — Friction proven to be the dominant predictor (66%→100% accuracy), not eligibility. The decision module's 100% track prediction rate (8/8 submissions) suggests the Mining Engine has discovered a deterministic extraction law: friction reduction protocols per track level are deterministic, not probabilistic. This challenges naive "best fit" models and suggests the system operates near deterministic bounds — a key marker for emergent predictability in agent-driven foraging.
