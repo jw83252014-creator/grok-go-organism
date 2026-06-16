@@ -157,6 +157,15 @@ For agents, the dashboard should be backed by a small JSON status file:
 
 The Markdown view is for humans. The JSON view is for agents.
 
+The public version of this contract is captured in:
+
+```text
+docs/living-organism-dashboard-spec.md
+dashboard/public-terrarium-status.example.json
+```
+
+Those files are safe to expose in the public repo. They describe the Terrarium view only; they intentionally omit raw logs, account data, credentials-adjacent state, money controls, shell controls, and private approval payloads.
+
 ## Design Principles
 
 - Simple and scannable first.
