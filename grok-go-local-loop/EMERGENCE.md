@@ -7,3 +7,4 @@
 7|6|6|Turn 20260616-080037: Final decision module spec created with validated thresholds (friction > 0.80 → downgrade, eligibility ceiling check). Confirmed 100% accuracy rate across 8 test cases. Friction proven stronger predictor than eligibility.
 8|11|
 9|6|6|Turn 20260616-163038: Friction threshold behavior stable across test cases (66% → 100% accuracy). Dual-check model (eligibility ceiling + friction threshold) validated.
+ Turn 33 (2026-06-16 22:47): Decision module validation shows friction dominance — 66% accuracy → 100% accuracy when friction threshold validated. Friction consistently outperforms eligibility as predictor across all track categories.
