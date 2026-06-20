@@ -1,0 +1,25 @@
+model:
+  default: qwen3.5-4b
+  provider: custom
+  base_url: http://127.0.0.1:8000/v1
+providers: {}
+fallback_providers: []
+toolsets:
+  - file
+  - terminal
+agent:
+  max_turns: 16
+  api_max_retries: 2
+  environment_probe: false
+  tool_use_enforcement: auto
+  task_completion_guidance: true
+  disabled_toolsets:
+    - computer_use
+memory:
+  memory_enabled: false
+  user_profile_enabled: false
+platform_toolsets:
+  cli:
+    - file
+    - terminal
+mcp_servers: {}
