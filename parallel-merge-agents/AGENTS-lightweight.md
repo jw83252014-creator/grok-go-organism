@@ -523,3 +523,19 @@ git worktree prune
 | Two green PRs that conflict semantically | **Combined-state** test catches it before `main` (§4) |
 | Flaky check freezes the queue          | Flaky-retry, long jobs **non-required/async** (§3, §7) |
 | `main` locked while one agent merges    | **Optimistic**: main never locked; rebase-and-retry (§2, §6) |
+
+---
+
+## Addendum — when the bottleneck is REBASING, not CI
+
+If your CI is fast (~2 min) but agents still stall for an hour, the problem isn't CI — it's
+**rebase contention**: each merge moves `main`, so every other agent re-rebases against a moving
+target. With 15 threads and 5–8 landing at once, the 3rd/4th/5th never catch up — a rebase cascade.
+
+**Fix: take rebasing out of the agents' hands entirely.**
+- An agent's job ends when it opens a green PR. **It never rebases a moving `main`.**
+- One **lander owns `main`** (a coordinator agent, or GitHub's native merge queue via the
+  `merge_group` trigger). The lander grabs the 5–8 ready PRs, rebases them **as one batch**, tests the
+  combined state **once** (~2 min), and fast-forwards them together. On failure it **bisects** out the
+  one bad PR and lands the rest.
+- Result: 8 deploys cost ~one rebase+test, not eight. Nobody chases a moving target → the cascade dies.
