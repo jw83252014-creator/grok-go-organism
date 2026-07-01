@@ -24,3 +24,9 @@ Build two narrow Researcher skills based on the Google DeepMind Science Skills p
 1. literature search
 2. source verification
 
+Current local skill drafts:
+
+- `../researcher-skills/literature-search/`
+- `../researcher-skills/source-verification/`
+
+Both skills validated on 2026-07-01. They are project-local contracts with JSON schemas, not global Codex skills yet.
