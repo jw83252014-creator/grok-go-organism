@@ -12,10 +12,10 @@ Primary source artifact:
 source-artifacts/gemini/AI-Agents-Inspired-by-Biological-Life.md
 ```
 
-This was updated from the newer downloaded Gemini export:
+This was updated from the newer downloaded Gemini export, then copied into the repo as a portable source artifact:
 
 ```text
-/Users/rentamac/Downloads/AI-Agents-Inspired-by-Biological-Life (1).md
+source-artifacts/gemini/AI-Agents-Inspired-by-Biological-Life.md
 ```
 
 ## Role

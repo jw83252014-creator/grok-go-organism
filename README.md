@@ -255,9 +255,9 @@ The launchd plist is intentionally an example. Replace `/Users/YOUR_USER/path/to
 
 ## Live System Notes
 
-The original live loop was writing into a separate local repo, not this share package:
+The original live loop was writing into a separate private runtime repo, not this share package:
 
-- Live repo: `/Users/rentamac/mining-engine`
+- Live repo: private local runtime repo
 - Live Grok log: `~/.grok/logs/unified.jsonl`
 - Live prompt handoff: `~/.grok/next-autonomous-prompt.txt`
 
@@ -309,6 +309,4 @@ docs/funding-and-safety-rules.md
 
 ## License / Sharing
 
-This repository is public for review and discussion.
-
-No open-source license has been selected yet. Until a `LICENSE` file is added, do not assume reuse rights beyond viewing and discussing the public materials.
+This repository is public under the MIT License. See `LICENSE`.
