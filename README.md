@@ -24,9 +24,23 @@ The useful framing is biological:
 ## Public Links
 
 - Website: https://grok-go.vercel.app
-- GitHub: https://github.com/jw83252014-creator/grok-go-organism
+- GitHub (Digital Organism): https://github.com/jw83252014-creator/grok-go-organism
+- GitHub (Quantitative Prediction-Market Bench): https://github.com/jw83252014-creator/crosscoin-open-bench
 - YouTube: https://youtube.com/@grokgolab
 - Working paper: https://github.com/jw83252014-creator/grok-go-organism/blob/main/research-paper/grok-go-living-research-organism.md
+- **v2 Architecture & GPU Compute Spec (Nov 2026):** [`docs/atp-engine-and-crosscoin-bench.md`](docs/atp-engine-and-crosscoin-bench.md)
+
+## v2 Evolution — ATP Engine, Hermes Agents & `crosscoin-open-bench` (Nov 2026)
+
+Six months after the original terminal genome loop, the Digital Organism has evolved into a **multi-cell Hermes-agent + local MLX + Cloud GPU** research architecture connected directly to [`crosscoin-open-bench`](https://github.com/jw83252014-creator/crosscoin-open-bench) (5m/15m Polymarket & Kalshi prediction-market microstructure studies — including published red results):
+
+- **Autonomic Nervous System:** [Nous Research Hermes Agents](https://github.com/NousResearch/hermes-agent) running a 6-shift daily curriculum (Radar, Karpathy-style AutoResearch, Knowledge Vault Mining, Harness Red-Team Audit, Nightly REM-Sleep Curator).
+- **Local Always-On Brain:** Apple Silicon M6 (`16 GB`) running `mlx_lm.server` (`Qwen3.5-9B` + bit-exact BF16-to-MLX LoRA adapters, calibrated `scale=1.6`) plus read-only L2 shadow daemons.
+- **Cloud GPU Evolution Passes (Google Colab Pro+ · NVIDIA L4 & H100):**
+  - **Stage-1 Causal Tabular Models:** Walk-forward LightGBM calibration (`OOS Brier 0.20690` vs `0.22013` market baseline).
+  - **Stage-2 BF16 LoRA Sprints:** REM-sleep curated OOS deltas distilled into local MLX weights (`Sprint #8` complete on L4; `Sprint #9` queued for H100).
+  - **Stage-3 Evolutionary Genome & Alpha Discovery Sweeps:** `10,000+` exit/regime genomes evaluated strictly out-of-sample (`60/40`, `n >= 30`, rolling alpha-decay checks). Highlighted discovery: Lag-1 regime-clustered adaptive exits (`ADAPTIVE_CLUSTER_LOCK80_BELL`) beating fixed `LOCK82` by **`2.1×` on untouched OOS tape (`n = 262`)** and by **`+502¢/sh` across `n = 63` identical live-L2 shadow windows** (simulated fills, no real orders).
+- **Full architecture, compute specs, and queued H100 passes:** see [`docs/atp-engine-and-crosscoin-bench.md`](docs/atp-engine-and-crosscoin-bench.md).
 
 ## Repository Layout
 
